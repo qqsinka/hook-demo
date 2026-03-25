@@ -1,0 +1,137 @@
+# Visual Studio
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+ipch/
+*.aps
+*.ncb
+*.opt
+*.plg
+*.idb
+*.idb2
+*.pdb
+*.ipdb
+
+# Build results
+[Dd]ebug/
+[D]ebugPublic/
+[Rr]elease/
+[R]eleases/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio 2015/2017/2019/2022 cache/options directory
+.vs/
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# MSTest test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+
+# Code Coverage Results
+*.coverage
+*.coveragexml
+coverage/
+coveragereport/
+
+# NCrunch
+*.ncrunchproject
+.*crunch*.local.xml
+nCrunchTemp_*
+
+# MightyMoose
+*.mm.*
+.autotest
+
+# Web workbench (Sass, Compass, Less)
+.sass-cache/
+.compass-cache/
+
+# Installshield output folder
+[Ee]xpress/
+
+# DocProject
+DocProject/buildhelp/
+DocProject/Help/*.HxT
+DocProject/Help/*.HxC
+DocProject/Help/*.hhc
+DocProject/Help/*.hhk
+DocProject/Help/*.hhp
+DocProject/Help/Html2
+DocProject/Help/html
+
+# Click-Once directory
+publish/
+
+# Publish web output
+*.[Pp]ublish.xml
+*.azurePubxml
+*.pubxml
+*.publishproj
+
+# Microsoft Azure Web App publish settings
+PublishScripts/
+
+# NuGet package restore
+*.nuget.props
+*.nuget.targets
+
+# C++ specific
+*.dll
+*.exe
+*.lib
+*.exp
+*.iobj
+*.ipdb
+*.tlog
+*.lastbuildstate
+*.programdb
+*.pch
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+
+# Mac
+.DS_Store
+
+# Recycle Bin
+$RECYCLE.BIN/
+
+# Backup files
+*.bak
+*.backup
+*~
